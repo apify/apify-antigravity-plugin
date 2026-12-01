@@ -1,5 +1,5 @@
 ---
-trigger: always_on
+trigger: model_decision
 description: "Apify routing: when the user mentions Apify, Actors, the Apify Store, SDK, CLI or apify.com, pick the matching apify-* skill or Apify MCP tool."
 ---
 
