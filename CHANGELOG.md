@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2](https://github.com/apify/apify-antigravity-plugin/releases/tag/v1.0.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+- Run the sync job in the automation environment ([322d055](https://github.com/apify/apify-antigravity-plugin/commit/322d055dabdbc02c85e4245479e5d28298e4c0a5))
+- **antigravity:** Update agent tools, rule trigger and actorization link ([c252cca](https://github.com/apify/apify-antigravity-plugin/commit/c252cca55432317729802b4bdc4760489b13f4ba))
+
+
 ## [1.0.1](https://github.com/apify/apify-antigravity-plugin/releases/tag/v1.0.1) (2026-11-26)
 
 ### 🐛 Bug Fixes
