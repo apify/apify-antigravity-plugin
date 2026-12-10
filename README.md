@@ -62,7 +62,7 @@ Requests are routed automatically. To talk to the Apify agent directly, start th
 | `/apify-generate-output-schema` | Generate output schemas for an existing Actor. |
 | `/apify-sdk-integration` | Add Actor runs to your own application with the `apify-client` package. |
 
-The plugin also adds the Apify MCP server (`https://mcp.apify.com`), the `apify` agent, and an always-on `apify` rule that does the routing.
+The plugin also adds the Apify MCP server (`https://mcp.apify.com`), the `apify` agent, and an `apify` rule that does the routing and loads when a request involves Apify.
 
 ## Building Actors and app integrations
 
