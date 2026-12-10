@@ -10,13 +10,10 @@ skills:
 inheritCustomizations: true
 tools:
   - run_command
-  - view_file
-  - write_to_file
+  - manage_task
+  - read_file
+  - write_file
   - edit_file
-  - list_dir
-  - find_by_name
-  - grep_search
-  - read_url_content
   - search_web
   - ask_question
 ---
