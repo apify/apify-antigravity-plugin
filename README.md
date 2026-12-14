@@ -75,7 +75,7 @@ Running existing Actors only needs the sign-in from the [Quick start](#quick-sta
     apify login
     ```
 
-    Where the browser login can't open, such as over SSH, use `apify login --token "$APIFY_TOKEN"` instead.
+    Where the browser login can't open, such as over SSH, export `APIFY_TOKEN` instead; the Apify CLI reads it from version 1.11.0. Don't pass the token as a command-line argument, which exposes it in shell history and process listings.
 
 - **Integrating Apify into your app** (`apify-sdk-integration`): your application reads `APIFY_TOKEN` from its environment. Note that `apify-client` is the package for calling Actors from your app; `apify` is the SDK for code that runs inside an Actor.
 
@@ -92,7 +92,7 @@ The plugin is text files and an icon. It has no hooks, sidecars, or scripts that
 | Path | What leaves your machine | Where it goes | Which credential is used |
 |---|---|---|---|
 | Apify MCP server | Your Actor searches, Actor inputs, and requests for run results and docs | `https://mcp.apify.com` | OAuth sign-in with your Apify account. Antigravity stores the OAuth token, not the plugin. |
-| Apify CLI | Commands the agent runs with your local Apify CLI, for example Actor runs and `apify push`, which uploads your Actor's source code | The Apify API | The Apify CLI's own login from `apify login` or `apify login --token` |
+| Apify CLI | Commands the agent runs with your local Apify CLI, for example Actor runs and `apify push`, which uploads your Actor's source code | The Apify API | The Apify CLI's own login from `apify login`, or `APIFY_TOKEN` from the environment |
 | SDK integration | Nothing at setup. The agent writes code into your application. | The Apify API, when you run your application | Your application reads `APIFY_TOKEN` from its own environment |
 
 Actor runs started through the Apify CLI identify themselves as coming from this plugin, so Apify can measure its usage. Apify processes this data under its [privacy policy](https://docs.apify.com/legal/privacy-policy).
@@ -101,11 +101,11 @@ Actor runs started through the Apify CLI identify themselves as coming from this
 
 **The Apify MCP server isn't connected.** Sign in as described in the [Quick start](#quick-start). Restart Antigravity after installing the plugin if the server doesn't appear.
 
-**The sign-in browser never opens or hangs.** You're likely in an environment without a browser. Sign in once on a machine that has one, or use the Apify CLI with `apify login --token` (see [Building Actors and app integrations](#building-actors-and-app-integrations)).
+**The sign-in browser never opens or hangs.** You're likely in an environment without a browser. Sign in once on a machine that has one, or export `APIFY_TOKEN` for the Apify CLI (see [Building Actors and app integrations](#building-actors-and-app-integrations)).
 
 **`apify` command not found.** Install the Apify CLI with `npm install -g apify-cli`.
 
-**`APIFY_TOKEN` not found.** Export `APIFY_TOKEN` in your shell before starting Antigravity when your app uses `apify-client`. For the Apify CLI, run `apify login --token` instead.
+**`APIFY_TOKEN` not found.** Export `APIFY_TOKEN` in your shell before starting Antigravity when your app uses `apify-client`. The Apify CLI reads the same variable from version 1.11.0; on older versions, update the CLI.
 
 **The wrong skill keeps getting picked.** Use the `apify` agent (`agy --agent apify`) and say what you want explicitly: run an existing Actor, build an Actor, turn a project into an Actor, generate output schemas, or add Apify to an app.
 
