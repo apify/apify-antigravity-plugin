@@ -29,4 +29,4 @@ Keep both, with the same bare URL; `validate.yml` checks that. Once spec mode is
    - `custom` + `custom_version`: use this for the first release, with `v1.0.0`. `plugin.json` already says `1.0.0`; the run creates the tag and changelog, which `auto` can't do without a prior tag.
 3. The workflow bumps `plugin.json` and `CHANGELOG.md`, tags `vX.Y.Z`, and attaches `apify-antigravity-plugin.zip`. It stops before any of that if the synced skills, agent, or rule are missing.
 
-Requires the `APIFY_SERVICE_ACCOUNT_GITHUB_TOKEN` secret, with push access to `main`.
+The push to `main` uses an Apify Open Source Release Bot token from `apify/actions/get-github-app-token`, which `.github/app-token-policy.yaml` allows. No secret is needed.
