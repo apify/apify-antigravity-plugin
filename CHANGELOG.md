@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3](https://github.com/apify/apify-antigravity-plugin/releases/tag/v1.0.3) (2026-12-17)
+
+### 🐛 Bug Fixes
+
+- 72 address antigravity marketplace qa findings ([9d96773](https://github.com/apify/apify-antigravity-plugin/commit/9d967736485c355a3e3c22880f2c03c731cefd7c))
+
+
 ## [1.0.2](https://github.com/apify/apify-antigravity-plugin/releases/tag/v1.0.2) (2026-12-10)
 
 ### 🐛 Bug Fixes
